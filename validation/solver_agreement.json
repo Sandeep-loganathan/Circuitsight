@@ -1,0 +1,63 @@
+{
+ "n": 500,
+ "seed": 42,
+ "solvable": 432,
+ "agree": 432,
+ "disagree": 0,
+ "shorted": 37,
+ "shorted_confirmed": 37,
+ "agreement_rate": 1.0,
+ "seconds": 31.3,
+ "module_circuits": 135,
+ "module_rejected_by_guard": 31,
+ "ngspice": {
+  "checked": 432,
+  "agree": 432
+ },
+ "by_family": {
+  "board": {
+   "n": 25,
+   "agree": 25
+  },
+  "bridge": {
+   "n": 40,
+   "agree": 40
+  },
+  "gpio": {
+   "n": 39,
+   "agree": 39
+  },
+  "ladder": {
+   "n": 44,
+   "agree": 44
+  },
+  "npn_led": {
+   "n": 15,
+   "agree": 15
+  },
+  "opamp": {
+   "n": 16,
+   "agree": 16
+  },
+  "parallel": {
+   "n": 66,
+   "agree": 66
+  },
+  "regulator": {
+   "n": 40,
+   "agree": 40
+  },
+  "series": {
+   "n": 55,
+   "agree": 55
+  },
+  "series_parallel": {
+   "n": 42,
+   "agree": 42
+  },
+  "switch_led": {
+   "n": 50,
+   "agree": 50
+  }
+ }
+}

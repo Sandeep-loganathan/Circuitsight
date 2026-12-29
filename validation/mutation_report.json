@@ -1,0 +1,217 @@
+{
+ "tasks": 636,
+ "answers": {
+  "by_type": {
+   "add_label": {
+    "caught": 125,
+    "total": 125
+   },
+   "div10_decade": {
+    "caught": 187,
+    "total": 187
+   },
+   "drop_label": {
+    "caught": 99,
+    "total": 99
+   },
+   "just_outside_tolerance": {
+    "caught": 187,
+    "total": 187
+   },
+   "minus_10pct": {
+    "caught": 187,
+    "total": 187
+   },
+   "minus_one": {
+    "caught": 59,
+    "total": 59
+   },
+   "none_instead": {
+    "caught": 99,
+    "total": 99
+   },
+   "nonexistent_label": {
+    "caught": 173,
+    "total": 173
+   },
+   "plus_10pct": {
+    "caught": 187,
+    "total": 187
+   },
+   "plus_one": {
+    "caught": 59,
+    "total": 59
+   },
+   "swap_label": {
+    "caught": 51,
+    "total": 51
+   },
+   "wrong_enum_NO": {
+    "caught": 86,
+    "total": 86
+   },
+   "wrong_enum_YES": {
+    "caught": 73,
+    "total": 73
+   },
+   "wrong_enum_neither": {
+    "caught": 41,
+    "total": 41
+   },
+   "wrong_enum_parallel": {
+    "caught": 34,
+    "total": 34
+   },
+   "wrong_enum_series": {
+    "caught": 41,
+    "total": 41
+   },
+   "x10_decade": {
+    "caught": 187,
+    "total": 187
+   }
+  },
+  "caught": 1875,
+  "total": 1875,
+  "misses": [],
+  "positive_controls": {
+   "accepted": 1459,
+   "total": 1459
+  }
+ },
+ "images": {
+  "images": 60,
+  "by_type": {
+   "erase_net_label": {
+    "caught": 2,
+    "total": 2,
+    "localized_to_label": 2
+   },
+   "erase_value_label": {
+    "caught": 60,
+    "total": 60,
+    "localized_to_label": 60
+   },
+   "flip_switch_in_image_only": {
+    "caught": 41,
+    "total": 41,
+    "localized_to_label": null
+   },
+   "net_labels_replaced_by_wires": {
+    "caught": 24,
+    "total": 24,
+    "localized_to_label": null
+   },
+   "reverse_led_in_image_only": {
+    "caught": 7,
+    "total": 7,
+    "localized_to_label": null
+   },
+   "swap_two_value_labels": {
+    "caught": 56,
+    "total": 56,
+    "localized_to_label": 54
+   },
+   "wrong_value_label": {
+    "caught": 60,
+    "total": 60,
+    "localized_to_label": 59
+   }
+  },
+  "caught": 250,
+  "total": 250,
+  "misses": []
+ },
+ "solver_bugs": {
+  "parallel_pair_treated_as_series": {
+   "applicable": 29,
+   "affected": 29,
+   "caught": 29
+  },
+  "switch_states_inverted": {
+   "applicable": 143,
+   "crashed_buggy_solver": 8,
+   "affected": 143,
+   "caught": 143
+  },
+  "resistor_stamp_doubled_conductance": {
+   "applicable": 227,
+   "affected": 200,
+   "caught": 200,
+   "no_effect": 27
+  },
+  "led_forward_drop_1p8V_instead_of_2V": {
+   "applicable": 135,
+   "affected": 127,
+   "caught": 127,
+   "no_effect": 8
+  }
+ },
+ "task_tampering": {
+  "clean_total": 636,
+  "clean_pass": 636,
+  "answer_tampered_total": 636,
+  "answer_tampered_caught": 636,
+  "netlist_tampered_total": 636,
+  "netlist_tampered_caught": 636
+ },
+ "design_bugs": {
+  "D1:any_resistor_counts_as_limiting": {
+   "applicable": 20,
+   "no_effect": 10,
+   "affected": 10,
+   "caught": 10
+  },
+  "D1:series_test_merges_3way_nodes": {
+   "applicable": 20,
+   "no_effect": 14,
+   "affected": 6,
+   "caught": 6
+  },
+  "D2:reverse_current_counted": {
+   "applicable": 41,
+   "no_effect": 41
+  },
+  "D2:threshold_compared_in_amps": {
+   "applicable": 41,
+   "no_effect": 24,
+   "affected": 17,
+   "caught": 17
+  },
+  "D3:power_as_I_times_R": {
+   "applicable": 43,
+   "affected": 34,
+   "caught": 34,
+   "no_effect": 9
+  },
+  "D3:unit_slip_mA_and_10x_rating": {
+   "applicable": 43,
+   "no_effect": 19,
+   "affected": 24,
+   "caught": 24
+  },
+  "D4:direct_switch_only": {
+   "applicable": 20,
+   "no_effect": 20
+  },
+  "D4:ignores_switch_positions": {
+   "applicable": 20,
+   "no_effect": 15,
+   "affected": 5,
+   "caught": 5
+  },
+  "D5:divider_ratio_upside_down": {
+   "applicable": 38,
+   "affected": 31,
+   "caught": 31,
+   "no_effect": 7
+  },
+  "D5:ignores_regulator_rail": {
+   "applicable": 38,
+   "no_effect": 36,
+   "affected": 2,
+   "caught": 2
+  }
+ },
+ "all_caught": true
+}

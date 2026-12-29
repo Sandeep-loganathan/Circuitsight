@@ -1,0 +1,168 @@
+{
+ "answer": 8.431372549,
+ "answer_display": "8.431",
+ "answer_type": "float",
+ "category": "reasoning",
+ "choices": null,
+ "circuit_id": "c0016",
+ "counterfactuals": {
+  "misread_value": [
+   1.069651741,
+   27.04402516,
+   2.704402516,
+   10.69651741
+  ]
+ },
+ "evidence": {
+  "checked": 4,
+  "min_font_px": 15.555555555555555,
+  "problems": [],
+  "visible": true
+ },
+ "family": "series",
+ "image": "image.png",
+ "image_sha256": "d935892493614bed4347bd4222c067721f4faf8a3139fe59a1f1b8d82e2ac48f",
+ "image_size": [
+  1024,
+  313
+ ],
+ "layout": {
+  "mirror": false,
+  "perm_seed": null,
+  "spacing": 1.0,
+  "variant": 0
+ },
+ "minimal_pair_group": null,
+ "minimal_pair_role": null,
+ "mutation": null,
+ "netlist": [
+  {
+   "closed": null,
+   "kind": "V",
+   "n1": 1,
+   "n2": 0,
+   "name": "V1",
+   "value": 5.0
+  },
+  {
+   "closed": null,
+   "kind": "DIODE",
+   "n1": 1,
+   "n2": 2,
+   "name": "D1",
+   "value": 0.7
+  },
+  {
+   "closed": null,
+   "kind": "R",
+   "n1": 2,
+   "n2": 3,
+   "name": "R1",
+   "value": 390.0
+  },
+  {
+   "closed": null,
+   "kind": "R",
+   "n1": 3,
+   "n2": 0,
+   "name": "R2",
+   "value": 120.0
+  }
+ ],
+ "perception_partner": "c0016-L0-P3",
+ "question": "With the switches exactly as drawn, what is the magnitude of the current through R2, in milliamperes? Assume ideal parts: wires have zero resistance, a closed switch is a perfect wire and an open switch is a break. A conducting LED drops exactly 2.0 V and is lit only if its forward current exceeds 1 mA; a conducting plain diode drops exactly 0.7 V; neither conducts in reverse. Answer with only a number in milliamperes (mA), no units.",
+ "question_key": {
+  "quantity": "current",
+  "skill": "R2",
+  "target": "R2"
+ },
+ "schema_version": "1.1",
+ "seed": 42,
+ "skill": "R2",
+ "skill_name": "current_voltage",
+ "solver_evidence": {
+  "A_vs_B": "agree",
+  "diode_on": {
+   "D1": true
+  },
+  "diode_state_method_A": "iterative",
+  "resistor_power_W": {
+   "R1": 0.02772433679,
+   "R2": 0.008530565167
+  },
+  "supply_current_A": 0.008431372549,
+  "supply_current_B": 0.008431372549,
+  "supply_current_B_exact": "43/5100"
+ },
+ "spec": {
+  "battery": {
+   "name": "V1",
+   "volts": 5.0
+  },
+  "bypass": null,
+  "circuit_id": "c0016",
+  "components": {
+   "D1": {
+    "kind": "DIODE",
+    "rev": false,
+    "vf": 0.7
+   },
+   "R1": {
+    "kind": "R",
+    "label": "390Ω",
+    "label_style": "kohm",
+    "value": 390
+   },
+   "R2": {
+    "kind": "R",
+    "label": "120Ω",
+    "label_style": "kohm",
+    "value": 120
+   }
+  },
+  "family": "series",
+  "has_distractor": false,
+  "low_ohm": false,
+  "n_components": 3,
+  "profile": "led",
+  "tier": "L1",
+  "tree": {
+   "c": [
+    {
+     "n": "D1",
+     "t": "L"
+    },
+    {
+     "n": "R1",
+     "t": "L"
+    },
+    {
+     "n": "R2",
+     "t": "L"
+    }
+   ],
+   "t": "S"
+  }
+ },
+ "style": {
+  "elem_len": 3.0,
+  "font": "DejaVu Sans",
+  "fontsize": 14,
+  "kicad": false,
+  "lw": 2.5,
+  "net_split": false,
+  "netlabels": false,
+  "scan": false,
+  "sketch": true
+ },
+ "task_id": "c0016-L0-R2",
+ "tier": "L1",
+ "tolerance": {
+  "abs": 0.01,
+  "rel": 0.02
+ },
+ "twin_group": null,
+ "unit": "mA",
+ "valid_labels": null,
+ "variant": "L0"
+}
